@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eul-rs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="panel">
+    <header>
+      <span class="title">eul-rs</span>
+      <span class="sub" id="uptime"></span>
+    </header>
+
+    <section id="sec-battery">
+      <h2>电池</h2>
+      <div id="battery"></div>
+    </section>
+
+    <section id="sec-cpu">
+      <h2>CPU <span class="hint" id="cpu-hint"></span></h2>
+      <div id="cpu-total"></div>
+      <div id="cpu-cores" class="cores"></div>
+      <div id="cpu-load" class="kv"></div>
+    </section>
+    <section id="sec-memory">
+      <h2>内存</h2>
+      <div id="memory"></div>
+    </section>
+
+    <section id="sec-network">
+      <h2>网络</h2>
+      <div id="network"></div>
+    </section>
+
+    <section id="sec-disk">
+      <h2>磁盘</h2>
+      <div id="disks"></div>
+    </section>
+
+    <section id="sec-sensors">
+      <h2>温度 / 风扇</h2>
+      <div id="sensors"></div>
+    </section>
+
+    <section id="sec-processes">
+      <h2>进程</h2>
+      <div class="proc-cols">
+        <div><h3>CPU 前列</h3><div id="proc-cpu"></div></div>
+        <div><h3>内存前列</h3><div id="proc-mem"></div></div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# Rust / Tauri build artifacts
+/target/
+src-tauri/target/
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# Local environment
+.env
+.env.local
